@@ -50,7 +50,7 @@ $marker // this is a comment
 
 ## Marker
 
-![marker example](assets/markerExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/markerExample.jpg|marker example]]
 
 Syntax:
 
@@ -78,7 +78,7 @@ $marker
 
 ## Regions
 
-![region example](assets/regionExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/regionExample.jpg|region example]]
 
 Syntax:
 
@@ -107,7 +107,7 @@ $region
 
 ## Planets
 
-![planet example](assets/planetExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/planetExample.jpg|planet example]]
 
 Syntax:
 
@@ -130,7 +130,7 @@ $planet
 
 ## Space Stations
 
-![station example](assets/stationExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/stationExample.jpg|station example]]
 
 Syntax:
 
@@ -157,7 +157,7 @@ $station
 
 ## Player Bases
 
-![base example](assets/baseExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/baseExample.jpg|base example]]
 
 Syntax:
 
@@ -201,7 +201,7 @@ $outpost
 
 ## Mining Platforms
 
-![base example](assets/platformExample.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/platformExample.jpg|mining platform example]]
 
 Syntax:
 
@@ -254,35 +254,35 @@ $size 9000
 
 Chat colors:
 
-![red](assets/colors/FF0000.png) #R
-![blue](assets/colors/0000FF.png) #B
-![gold](assets/colors/FFD700.png) #D
-![green](assets/colors/008000.png) #G
-![black](assets/colors/000000.png) #K
-![orange](assets/colors/FFA500.png) #O
-![pink](assets/colors/FFC0CB.png) #P
-![purple](assets/colors/800080.png) #U
-![white](assets/colors/FFFFFF.png) #W
-![yellow](assets/colors/FFFF00.png) #Y
-![hex](assets/colors/00BBFF.png) #c00BBFF (hex color)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FF0000.png|red]] #R
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/0000FF.png|blue]] #B
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FFD700.png|gold]] #D
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/008000.png|green]] #G
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/000000.png|black]] #K
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FFA500.png|orange]] #O
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FFC0CB.png|pink]] #P
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/800080.png|purple]] #U
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FFFFFF.png|white]] #W
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/FFFF00.png|yellow]] #Y
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/00BBFF.png|hex]] #c00BBFF (hex color)
 
 Example player colors:
 
-![4D85BE](assets/colors/4D85BE.png) #c4D85BE
-![BA6E34](assets/colors/BA6E34.png) #cBA6E34
-![40C0C3](assets/colors/40C0C3.png) #c40C0C3
-![BE393A](assets/colors/BE393A.png) #cBE393A
-![CC3FA5](assets/colors/CC3FA5.png) #cCC3FA5
-![B4C402](assets/colors/B4C402.png) #cB4C402
-![5854A1](assets/colors/5854A1.png) #c5854A1
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/4D85BE.png|4D85BE]] #c4D85BE
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/BA6E34.png|BA6E34]] #cBA6E34
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/40C0C3.png|40C0C3]] #c40C0C3
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/BE393A.png|BE393A]] #cBE393A
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/CC3FA5.png|CC3FA5]] #cCC3FA5
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/B4C402.png|B4C402]] #cB4C402
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/5854A1.png|5854A1]] #c5854A1
 
 Example region colors:
 
-![87372C](assets/colors/87372C.png) #c87372C
-![873E2C](assets/colors/873E2C.png) #c873E2C
-![985036](assets/colors/985036.png) #c985036
-![694226](assets/colors/694226.png) #c694226
-![625828](assets/colors/625828.png) #c625828
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/87372C.png|87372C]] #c87372C
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/873E2C.png|873E2C]] #c873E2C
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/985036.png|985036]] #c985036
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/694226.png|694226]] #c694226
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/625828.png|625828]] #c625828
 
 (actual region colors have an alpha value added based on zoom level)
 
@@ -295,7 +295,7 @@ Default colors:
 
 ## Editor
 
-![editor](assets/editor.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/editor.jpg|editor]]
 
 The Map Builder has a build-in code editor with syntax highlighting. It can validate and apply local changes to the map. But in order to save these changes, a backend has to be configured first (you can skip this if you have opened an externally hosted map using a deeplink). 
 
@@ -303,7 +303,7 @@ The Map Builder has a build-in code editor with syntax highlighting. It can vali
 
 The lagrange-data site doesn't provide a free database. It is "client-side only". There is also no authentication. This is all about a game and people want to stay anonymous. But on the other hand, you probably want some level of restriction, to keep the map private to your organization. The current solution to that is "bring your own backend". You host your maps yourself, you share the URL within your organization and you decide yourself when to invalidate the URL.
 
-![editor](assets/backendConfig.jpg)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/backendConfig.jpg|backend specification]]
 
 Requirements for the backend part are also listed on the lagrange-data site inside the "Configure backend" section.
 
