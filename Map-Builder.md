@@ -1,22 +1,6 @@
 # Map Builder
 
-![map example](assets/mapExample.jpg)
-
-Table of contents:
-- [Markup Syntax](#markup-syntax)
-- [Keywords](#keywords)
-- [Marker](#marker)
-- [Regions](#regions)
-- [Planets](#planets)
-- [Space Stations](#space-stations)
-- [Player Bases](#player-bases)
-- [Player Outposts](#player-outposts)
-- [Mining Platforms](#mining-platforms)
-- [Basic map properties](#basic-map-properties)
-- [Colors](#colors)
-- [Editor](#editor)
-- [Backend](#backend)
-- [Sharing a map](#sharing-a-map)
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/mapExample.jpg|map example]]
 
 ## Markup Syntax
 
