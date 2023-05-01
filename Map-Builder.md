@@ -1,8 +1,6 @@
-# Map Builder
-
 [[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/mapExample.jpg|map example]]
 
-## Markup Syntax
+# Markup Syntax
 
 The map builder can be used to visualize and share information about a star system. It uses its own markup language for defining content and map properties. 
 
@@ -33,7 +31,7 @@ $marker // this is a comment
 (1020,2020) // another comment
 ```
 
-## Keywords
+# Keywords
 
 - `$marker` for placing marker points
 - `$region` for defining region areas
@@ -250,7 +248,7 @@ $serverName V1357 Leo
 $size 9000
 ```
 
-## Colors
+# Colors
 
 Chat colors:
 
@@ -293,13 +291,13 @@ Default colors:
 [[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/4D85BE.png|default player color]] player (#c4D85BE)
 [[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/colors/D0AE55.png|default area station color]] areas & stations (#cD0AE55)
 
-## Editor
+# Editor
 
 [[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/editor.jpg|editor]]
 
 The Map Builder has a build-in code editor with syntax highlighting. It can validate and apply local changes to the map. But in order to save these changes, a backend has to be configured first (you can skip this if you have opened an externally hosted map using a deeplink). 
 
-## Backend
+# Backend
 
 The lagrange-data site doesn't provide a free database. It is "client-side only". There is also no authentication. This is all about a game and people want to stay anonymous. But on the other hand, you probably want some level of restriction, to keep the map private to your organization. The current solution to that is "bring your own backend". You host your maps yourself, you share the URL within your organization and you decide yourself when to invalidate the URL.
 
@@ -311,7 +309,7 @@ The build-in editor will also ask for a passcode when saving changes. This passc
 
 If you don't want to build a backend from scratch, you could also consider to clone and host [this](https://github.com/yosuzuk/lagrange-data-proxy) (it's a Netlify function serving as proxy to [Rentry.co](https://rentry.co/), a markdown pastebin).
 
-## Sharing a map
+# Sharing a map
 
 Once you have opened a map, take the URL from your browser's adress bar. It can serve as a deep link.
 
