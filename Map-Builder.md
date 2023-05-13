@@ -222,6 +222,29 @@ $platform
 (5680,3580) amp #c0077FF 上級プラットフォーム
 ```
 
+## Hive
+
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/hiveExample.jpg|hive example]]
+
+Syntax:
+
+```
+$hive
+<point><point> [<color>] [<label>]
+```
+
+You can place hives after the `$hive` keyword. Each hive needs at least two corner points. Both corner points will be rounded to fit the hive onto the grid.
+
+Example:
+
+```
+$hive
+(5500,3550)(5550,3500) Union X
+(5560,3510)(5600,3550) #cBA6E34 Guild Y
+(5550,3580)(5530,3560) #cBE393A
+(5590,3560)(5560,3590) #c4D85BE Clan Z
+```
+
 ## Basic map properties
 
 Syntax:
