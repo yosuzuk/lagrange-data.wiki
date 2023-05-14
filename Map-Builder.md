@@ -39,8 +39,8 @@ $marker // this is a comment
 - `$station` for building space stations and cities
 - `$base` for placing player bases
 - `$outpost` for placing player outposts
-- `$platform` for playing mining platforms
-- `$hive` for hives
+- `$platform` for placing mining platforms
+- `$hive` for placing hives
 - `$name` to name the map
 - `$serverName` for server name / name of the star system
 - `$size` for the size of the coordinate system
