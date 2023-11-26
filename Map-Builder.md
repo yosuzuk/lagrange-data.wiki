@@ -41,6 +41,7 @@ $marker // this is a comment
 - `$outpost` for placing player outposts
 - `$platform` for placing mining platforms
 - `$hive` for placing hives
+- `$shape` for placing custom shapes
 - `$name` to name the map
 - `$serverName` for server name / name of the star system
 - `$size` for the size of the coordinate system
@@ -244,6 +245,27 @@ $hive
 (5560,3510)(5600,3550) #cBA6E34 Guild Y
 (5550,3580)(5530,3560) #cBE393A
 (5590,3560)(5560,3590) #c4D85BE Clan Z
+```
+
+## Custom Shapes
+
+[[https://github.com/yosuzuk/lagrange-data/blob/main/guide/assets/customShapeExample.jpg|shape example]]
+
+Syntax:
+
+```
+$shape
+<point><point><point>... [<type>] [<color>]
+```
+
+You can place custom shapes after the `$shape` keyword. Each shape needs at least three points. Custom shapes are only visible at a certain zoom level.
+
+Example:
+
+```
+$shape
+(2200,2400)(2210,2450)(2230,2500)(2300,2420)(2260,2390) filled #c666666
+(2312,2393)(2337,2428)(2354,2531)(2410,2459)(2372,2373) outlined #G
 ```
 
 ## Basic map properties
