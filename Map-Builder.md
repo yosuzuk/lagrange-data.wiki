@@ -260,6 +260,10 @@ $shape
 
 You can place custom shapes after the `$shape` keyword. Each shape needs at least three points. Custom shapes are only visible at a certain zoom level.
 
+Types:
+- `filled` - no border but filled with the given color (default)
+- `outlined` - border only
+
 Example:
 
 ```
